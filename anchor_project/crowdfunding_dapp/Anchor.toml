@@ -1,0 +1,22 @@
+[toolchain]
+package_manager = "yarn"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+crowdfunding_dapp = "HwP5rdFik7AwnSN2GLEnKHsxdz4u3TBvpt6SpokbTyRs"
+
+[programs.devnet]
+crowdfunding = "C3GoNEEjQuqMTV24UbctN11x8D9tv9qH7QbXeCE2eBEz"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
